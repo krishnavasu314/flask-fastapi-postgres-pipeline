@@ -1,0 +1,6 @@
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+SQLAlchemy==2.0.27
+psycopg2-binary==2.9.9
+requests==2.31.0
+dlt[postgres]>=0.4.6,<0.5.0
